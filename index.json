@@ -1,0 +1,73 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Jake's DSH Plugin Market",
+    "zh": "Jake 的 DSH 插件市场"
+  },
+  "description": {
+    "en": "Curated DSH bundles used on this machine. Add an entry to plugins[] to publish one.",
+    "zh": "本机使用的 DSH 插件索引。要发布新插件，往 plugins[] 里加一条即可。"
+  },
+  "metadata": {
+    "categories": {
+      "tools": { "title": { "en": "Agent tools", "zh": "Agent 工具" } },
+      "workflow": { "title": { "en": "Workflow", "zh": "工作流" } }
+    },
+    "labels": {
+      "official": { "title": { "en": "Official", "zh": "官方" } }
+    },
+    "sortKeys": {
+      "added": { "title": { "en": "Date added", "zh": "收录时间" }, "order": "desc" }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@deepseek-ai/dsh-experimental-session-search",
+      "title": { "en": "Session Search", "zh": "历史会话搜索" },
+      "description": {
+        "en": "Give agents tools to search and read earlier sessions from the current workspace.",
+        "zh": "让 agent 搜索并读取当前工作区里更早的会话。"
+      },
+      "author": "DeepSeek",
+      "repository": { "url": "https://github.com/deepseek-ai/deepseek-harness" },
+      "metadata": {
+        "category": "tools",
+        "keywords": ["search", "session", "history"],
+        "labels": ["official"],
+        "sortKeys": { "added": 20261211 }
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007120,
+          "source": { "type": "npm" },
+          "engines": {}
+        }
+      ]
+    },
+    {
+      "name": "@deepseek-ai/dsh-experimental-badge-skill-bundle",
+      "title": { "en": "Powered-by Badge", "zh": "署名徽章" },
+      "description": {
+        "en": "Let agents add a “powered by dsh” badge to documents, pull requests, and other outputs.",
+        "zh": "让 agent 在文档、PR 等产出上加一个 “powered by dsh” 徽章。"
+      },
+      "author": "DeepSeek",
+      "repository": { "url": "https://github.com/deepseek-ai/deepseek-harness" },
+      "metadata": {
+        "category": "workflow",
+        "keywords": ["badge", "skill", "output"],
+        "labels": ["official"],
+        "sortKeys": { "added": 20261211 }
+      },
+      "versions": [
+        {
+          "version": "0.2.2-rc.5",
+          "publishTimestamp": 1795007012,
+          "source": { "type": "npm" },
+          "engines": {}
+        }
+      ]
+    }
+  ]
+}
